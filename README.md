@@ -1,5 +1,10 @@
 # Local AI Performance Center
 
+> [!NOTE]
+> **이 저장소는 [PC Control Center](https://github.com/Heo1113/pc-control-center)로 통합되었습니다.**
+> 이후 개발은 PC Control Center에서 진행하며, 이 저장소는 보관(Archive) 상태로 기존 브랜치·커밋을 그대로 보존합니다.
+> 통합에 쓰인 원본: `main` 브랜치의 커밋 `5b6aae1` (PC Control Center의 [`modules/local-ai-performance-center`](https://github.com/Heo1113/pc-control-center/tree/main/modules/local-ai-performance-center), 출처 기록은 [`modules/IMPORTS.json`](https://github.com/Heo1113/pc-control-center/blob/main/modules/IMPORTS.json)의 `A` 항목).
+
 Windows 11에서 로컬 AI 추론 환경(우선 **Strata**)을 관측하는 독립형 데스크톱 프로그램입니다.
 GPU·CPU·RAM 사용량과 AI 추론 성능을 실시간으로 보여 주고, SQLite에 장기간 기록해 **설정 변경·엔진 업데이트 전후**를 비교합니다.
 
